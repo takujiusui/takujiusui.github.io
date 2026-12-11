@@ -17,8 +17,6 @@ For the latest publications, please check <a href="https://scholar.google.ca/cit
 <div class="publication">
 
 Graydon, G.J., Kester, N.J., Akbar, M.N., Bontrager, M., Briscoe Runquist, R.D., Eckert, I., Fargo, H.T., Gómez Quijano, M.J., de la Riva, A.H.M., Kharouba, H.M., LaMontagne, J.M., McGale, C.M., Moutouama, J.K., Urquhart, C.A., <strong>Usui, T.</strong> & Brown, C.D. (2026) <br> <a href="https://www.biorxiv.org/content/10.64898/2026.12.03.771074v1">Mast seeding constrains the geographic range of perrenial plants</a>. <br> <i>BioRxiv</i>, doi: 10.64898/2026.12.03.771074v1
- 
-Urquhart, C.A., <strong>Usui, T.</strong>, Angert, A.L. & Williams, J.L. (2026) <br> <a href="https://www.biorxiv.org/content/10.64898/2026.06.01.729372v1">Eco-evolutionary dynamics are shaped by competition in experimental range expansions</a>. <br> <i>BioRxiv</i>, doi: 10.64898/2026.06.01.729372
 
 </div>
 
